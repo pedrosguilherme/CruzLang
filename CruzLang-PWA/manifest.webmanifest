@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "CruzLang",
+  "short_name": "CruzLang",
+  "description": "Leitor de EPUB, PDF, TXT e SRT com tradução, marcações, vocabulário e repetição espaçada.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": ["education", "books"],
+  "background_color": "#f7f5f1",
+  "theme_color": "#f7f5f1",
+  "icons": [
+    { "src": "icons/icon-16.png", "sizes": "16x16", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-20.png", "sizes": "20x20", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-24.png", "sizes": "24x24", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-32.png", "sizes": "32x32", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-44.png", "sizes": "44x44", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-48.png", "sizes": "48x48", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-64.png", "sizes": "64x64", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-96.png", "sizes": "96x96", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-128.png", "sizes": "128x128", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-150.png", "sizes": "150x150", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/library.png", "sizes": "1440x1000", "type": "image/png", "form_factor": "wide", "label": "Biblioteca do CruzLang" },
+    { "src": "screenshots/reader.png", "sizes": "1440x1000", "type": "image/png", "form_factor": "wide", "label": "Leitor do CruzLang" }
+  ]
+}
